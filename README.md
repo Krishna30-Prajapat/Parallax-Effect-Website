@@ -30,6 +30,4 @@ This project is open-source and available under the MIT License.
 
 For any inquiries, feel free to reach out:
 
-GitHub: yourusername
-
-Email: your@email.com (Replace with your actual contact info)
+Email: krishnaprajapat360@gmail.com
